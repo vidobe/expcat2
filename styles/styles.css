@@ -11,13 +11,18 @@
  */
 
 :root {
+  /* Amsterdam brand colors */
+  --amsterdam-red: #EC0000;
+  --amsterdam-dark-blue: #004699;
+  --amsterdam-light-blue: #0077B6;
+
   /* colors */
   --background-color: white;
   --light-color: #f8f8f8;
   --dark-color: #505050;
-  --text-color: #131313;
-  --link-color: #3b63fb;
-  --link-hover-color: #1d3ecf;
+  --text-color: #000;
+  --link-color: #004699;
+  --link-hover-color: #002d5c;
 
   /* fonts */
   --body-font-family: roboto, roboto-fallback, sans-serif;
@@ -254,4 +259,67 @@ main .section.highlight {
   background-color: var(--light-color);
   margin: 0;
   padding: 40px 0;
+}
+
+/* Amsterdam-specific styles */
+
+/* Hero styling for Amsterdam */
+.hero {
+  background-color: var(--amsterdam-dark-blue);
+}
+
+.hero h2 {
+  color: white;
+  font-size: var(--heading-font-size-l);
+}
+
+.hero ul {
+  list-style: none;
+  padding: 0;
+}
+
+.hero li {
+  margin: 8px 0;
+}
+
+.hero a {
+  color: white;
+}
+
+.hero a:hover {
+  color: #cce5ff;
+}
+
+/* Cards styling for Amsterdam - icon cards */
+.cards > ul > li {
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  transition: box-shadow 0.2s ease;
+}
+
+.cards > ul > li:hover {
+  box-shadow: 0 4px 12px rgb(0 70 153 / 15%);
+}
+
+.cards .cards-card-image img {
+  max-width: 80px;
+  max-height: 80px;
+  object-fit: contain;
+  aspect-ratio: 1;
+  margin: 16px auto;
+  display: block;
+}
+
+.cards .cards-card-body a {
+  color: var(--amsterdam-dark-blue);
+  font-weight: 500;
+}
+
+/* Columns styling for topic links */
+.columns a:any-link {
+  color: var(--amsterdam-dark-blue);
+}
+
+.columns a:hover {
+  text-decoration: underline;
 }

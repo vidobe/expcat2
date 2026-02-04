@@ -7,6 +7,7 @@
   position: relative;
   padding: 40px 24px;
   min-height: 300px;
+  background-color: var(--amsterdam-dark-blue, #004699);
 }
 
 .hero h1 {

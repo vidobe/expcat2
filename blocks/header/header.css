@@ -4,6 +4,7 @@ header .nav-wrapper {
   width: 100%;
   z-index: 2;
   position: fixed;
+  border-bottom: 1px solid #e0e0e0;
 }
 
 header nav {
@@ -149,7 +150,7 @@ header .nav-brand {
 }
 
 header nav .nav-brand img {
-  width: 128px;
+  width: 150px;
   height: auto;
 }
 
@@ -175,6 +176,27 @@ header nav .nav-sections ul {
 
 header nav .nav-sections ul > li {
   font-weight: 500;
+}
+
+header nav .nav-sections a:hover {
+  color: var(--amsterdam-dark-blue, #004699);
+}
+
+/* tools */
+header nav .nav-tools {
+  grid-area: tools;
+}
+
+header nav .nav-tools ul {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+header nav .nav-tools a {
+  text-decoration: none;
 }
 
 header nav .nav-sections ul > li > ul {
@@ -269,4 +291,16 @@ header nav .nav-sections ul > li > ul > li {
 /* tools */
 header nav .nav-tools {
   grid-area: tools;
+}
+
+header nav .nav-tools ul {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+header nav .nav-tools a {
+  text-decoration: none;
 }

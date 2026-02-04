@@ -1,0 +1,26 @@
+{
+  "templates": [
+    {
+      "name": "Amsterdam Homepage",
+      "urls": ["https://www.amsterdam.nl/"],
+      "description": "Government homepage with hero news section, quick links grid, and topic navigation",
+      "blocks": [
+        {
+          "name": "hero",
+          "instances": [".grid-campagne", ".subgrid-southwest"],
+          "section": "hero-news"
+        },
+        {
+          "name": "cards",
+          "instances": [".grid-superlink"],
+          "section": "quick-links"
+        },
+        {
+          "name": "columns",
+          "instances": [".grid-lijst.has-multicol-4"],
+          "section": "all-topics"
+        }
+      ]
+    }
+  ]
+}
